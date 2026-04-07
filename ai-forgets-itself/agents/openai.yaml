@@ -1,0 +1,7 @@
+interface:
+  display_name: "AI Forgets Itself"
+  short_description: "Expand drafts and reduce templated AI-like phrasing."
+  default_prompt: "Use $ai-forgets-itself to expand or de-AI this thesis paragraph while preserving my viewpoint."
+
+policy:
+  allow_implicit_invocation: true
