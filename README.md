@@ -1,8 +1,8 @@
 <div align="center">
 
-# ai-forgets-itself
+# ai-forgets-itself.skill
 
-### 让 AI 忘掉它自己
+### 让 AI 忘掉它自己.skill
 
 ![Platforms](https://img.shields.io/badge/Platforms-Claude%20Code%20%7C%20Codex%20%7C%20OpenClaw-2563eb)
 ![Modes](https://img.shields.io/badge/Modes-Expand%20%7C%20De--AI%20%7C%20Hybrid-16a34a)
